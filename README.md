@@ -15,11 +15,11 @@ A curses based text adventure game.
 
 ---
 
-### Exe structure
+### Release structure
 
 ```bash
 NeuralNoir/
-    data/
+    Data/
         game.json
     NeuralNoir.exe
 
