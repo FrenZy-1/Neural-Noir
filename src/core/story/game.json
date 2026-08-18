@@ -1,0 +1,5207 @@
+{
+    "prologue": {
+      "id": "prologue",
+      "nodetype": "mainbranch",
+      "description": "The prologue: Noir's daily routine, backstory, the narrator's introduction, the falling drones, heading to MechaBite, meeting Rebecca, and learning about 'The Glitch'.",
+      "story": [
+        {
+          "type": "story",
+          "text": "18:00 - 3525, 15th | 1525 PVF. \nGilded Chasm, Obelisk."
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrr whirrrrrrrr, whoooosh***"
+        },
+        {
+          "type": "sfx",
+          "text": "***beep beep beep***"
+        },
+        {
+          "type": "sfx",
+          "text": "***beep beep beep***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": ". . . It sure is noisy . . . (yawns)."
+        },
+        {
+          "type": "sfx",
+          "text": "***clang . . . clink . . . CRASH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": ". . . goddamnit, these new drones keep falling out of the sky every goddamn second . . . *or are these the first-gen ones that weren't decommissioned?* (rubs eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***shuffles hair***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": "(exhales) . . . Better get ready . . . *I guess*."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "story",
+          "text": "It was any other day for Noir. Woke up at 7 am. Got ready and opened shop at 8:30 am sharp."
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": "All right! (stretches) now, the waiting game begins *. . .* (sighs) *I sure hope someone comes before I lose my mind*."
+        },
+        {
+          "type": "story",
+          "text": "He runs a small shop named “Lumious”. The shop is quite small. Tucked away in a dark alley, now abandoned. Few know of this place now that it is devoid of people who used to venture here. *poetic.*"
+        },
+        {
+          "type": "story",
+          "text": "Anyways, our Noir here used to be a Security System Developer . . . if you believe it. From his current state, one can rightly assume that he's someone ordinary. And that *someone* would be right. Noir Laurent IS ordinary . . . *mostly*. The thing is, our little Noir here comes from The Spire, Elysium. A technology-rich sector. There, he was *unfortunately* thrown away by his parents. Estranged. All because of one teeny tiny detail. He didn't have an interest in robotics . . . Quite ironic if you look at his current profession (ROBOTICS shop) . . . And, as to why that was important? I *frankly*, don't know. His parents were robot maniacs . . . *maybe*."
+        },
+        {
+          "type": "story",
+          "text": "Oh! And I'm the narrator btw. Nice to meet you. Asking questions about me is . . . *unappreciated*. Thanks."
+        },
+        {
+          "type": "story",
+          "text": "Where was I? Ah yes, continuing. After his parents kicked him out 22 years ago, Noir ran to Forge Nexus, Obelisk. It's a strange place to have a meltdown but . . . *you do you* I guess. Now going into the past:"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG! . . . BANG! . . . BANG!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***SCREEECH! SCREEECH!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Young Noir",
+          "text": "(panting) . . . why did I come here? I don't even like robots . . ."
+        },
+        {
+          "type": "story",
+          "text": "These were the exact words of Noir standing in front of Arneus Robotics, the shop of Silas Hallow. A little more than 2 decades earlier."
+        },
+        {
+          "type": "dialogue",
+          "character": "Silas",
+          "text": "(gritty voice) OI! what did you say in front of my shop, you brat?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": "(startled) What? Huh? . . . (suspicious) . . . Who are you?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Silas",
+          "text": "(exasperated) Who I am doesn't matter. After what you said, I can't really leave you alone? . . . *Can I?* . . . c'mere, let's go. (grabs Noir's collar)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Noir",
+          "text": "(shocked) Huh!? Wait!? What!? . . . AAAAaaa- (cut)"
+        },
+        {
+          "type": "story",
+          "text": "This . . . was the very first interaction between Silas and Noir (*pretty* funny if you ask me). Now, you might ask a question. “Who is this guy?” Well, Silas is Noir's mentor and taught him *everything* he knows today about robotics and low-scale AI in about 12 years. Silas was the one to put an interest of robotics in Noir and is like a father figure to him. A good fellow."
+        },
+        {
+          "type": "story",
+          "text": "Another question you might ask is: “Why is every other shop a robotics shop? Do people marry robots here or something?”, and you would be . . . WRONG. Well . . . *partially* (people do marry cyborgs here). You see, we are in The Plane Realm. The artificial earth that's a disc, instead of a sphere (haha, get it? “Plane”. . . nvm). The reason we're not on earth is the event which occurred 1525 years ago, The Veil Fall."
+        },
+        {
+          "type": "story",
+          "text": "“Woah! . . . that's a cool name.” you might think and *yes*. It's pretty cool. These guys know how to name stuff, *but* . . . the only thing cool about The Veil Fall (VF for short) is its name . . . *that's it*. This event was an apocalypse caused by the humans themselves . . . *not surprising*. Well, enough backstory for now. You . . . the player will get to know more further up in the story."
+        },
+        {
+          "type": "story",
+          "text": "From this point on, you will be playing as Noir. Our cute little MC. Don't *worry*, I won't be going anywhere except backstage. I'll pop up from time to time to narrate things (I *AM* the narrator btw). Your lovely neighbourhood narrator, out!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(looking around) Damn, it's even more deserted today. Is it the fault of the drones? (faint crashes and bangs nearby) . . . *I think it's the fault of the drones crashing everywhere and . . . they're dropping like flies today. These things don't really do that . . . why are they doing that*?"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC",
+          "text": "(shouts) OI! NOIR!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns head) What? (looks around) WHY ARE YOU SHOUTING FROM OUTSIDE THE ALLEY?"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC",
+          "text": "THATS NOT THE PROBLEM RIGHT NOW! CLOSE YOUR SHOP! ANOTHER NOTICE CAME ABOUT THE FALLING DRONES! THEY SAY THERE'S A GLITCH IN THE SECTOR'S MAIN CONTROL SYSTEMS THIS TIME! YOU MIGHT GET HIT ON THE HEAD BY ONE! EVERYONE'S LEAVING!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(shouts back) AGAIN!? . . . THANKS ANYWAYS! I'LL WAIT A LITTLE THEN CLOSE THINGS UP! (waves)"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC",
+          "text": "SUIT YOURSELF! I'M GETTING OUT OF HERE! (waves) SEE YA LATER! (turns away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "YEAH! LATER! . . . (suspicious) *I knew this was strange . . . What's going on with Gilded recently? . . . It had a pretty high ranking in that recent sector tech ranking list. Idk, what was it called again? Forget it.* (starts cleaning up)"
+        },
+        {
+          "type": "sfx",
+          "text": "***clang . . . clank . . . rattle***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(stops) Huh? What's that noise? (looks around)"
+        },
+        {
+          "type": "sfx",
+          "text": "***Clang . . . screeeeech . . . CRASH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(screams) AAAAaaaah! (jumps back). Haaaah, (steadies breathing) . . . goddamnit, that scared the shit out of me. (looks at object) . . . Another drone . . . (looks closer) . . . *It's a fifth-gen?! What!?* . . . *I should leave. Like, right now.* (hurries)"
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "story",
+          "text": "23:30 - 3525, 15th | 1525 PVF. \nMain Bazaar. Forge Nexus, Obelisk."
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "sfx",
+          "text": "***chatter, murmur . . .***"
+        },
+        {
+          "type": "sfx",
+          "text": "***shuffle, scuff, stomp . . .***"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrr . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(walking) . . . *Why is this place crowded?* (confused) *Forget it, let's find somewhere to eat . . . Or should I just go to MechaBite again?* (looks around)"
+        },
+        {
+          "type": "sfx",
+          "text": "***chatter, chatter . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *It's getting pretty difficult to naviagte right now.*"
+        },
+        {
+          "type": "sfx",
+          "text": "***squeeze . . . thud!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC 1",
+          "text": "Oof! . . . Sorry!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "It's okay. No problem."
+        },
+        {
+          "type": "sfx",
+          "text": "***shuffle . . . scuff . . . stomp!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC 2",
+          "text": "Ouch! (jolts slightly)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Ah! Im really sorry! Are you okay?"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC 2",
+          "text": "(smiles) No worries! It happens. More so today because of the crowd right now."
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC 1",
+          "text": "(chuckles) I guess we're all getting thrown around in this crowd. (walks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "haha, it seems so. (laughs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "NPC 2",
+          "text": "(laughs, walks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *I gotta be careful*. (looks at sign) Oh! Here it is, MechaBite Diner. One of my most liked places to eat . . . (chuckles) *Why did I sound like a journalist there?* (changes voice) “Welcome to one of the most popular tourist spots Vanaheim!” (laughs)"
+        },
+        {
+          "type": "sfx",
+          "text": "***creeeeaak. ring, ring***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Welcome! A table for?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "One. Please."
+        },
+        {
+          "type": "sfx",
+          "text": "***click***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Please sit here, and someone will be here to take your order shortly. (smiles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(nods) . . . *The food is sorted. Now, what am I going to do after this? . . .*"
+        },
+        {
+          "type": "sfx",
+          "text": "***robot passes by . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "*Wait . . . What happened to those drones? They aren't malfunctioning here though? What? Why? Was that localized to only a sector? . . . I mean, every control system is linked up to Nirvana so if anything happens in one sector, it should also happen in other sectors and sub-realms . . . This is getting weird . . . And . . . Why were the fifth-gen drones also malfunctioning? They were just employed a year ago . . .*"
+        },
+        {
+          "type": "sfx",
+          "text": "***soft thud***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Here's the menu sir."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(snaps back) Ah! Yes yes thank you. (looks carefully) Can I have the, uhh . . . *Should I get the Fish N Chips or The Steak?* . . . Fish n Chips please."
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "One order of Fish n Chips and what fish do you want sir?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Hmmm, I don't know. The most ordered one i guess."
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Alright! I will bring your order as soon as it's ready. Anything else i cant get for you?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No, thank you."
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "(nods slightly and walks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "*. . . Hmmm, this is really weird . . . Like, if the fifth-gen drones were failing then that means there is a slight possibility of the latest sixth-gen ones to be malfunctioning aswell . . . but i'd have to go to The Spire to check . . . Let me check the news real quick . . . (takes out phone)*"
+        },
+        {
+          "type": "dialogue",
+          "character": "Stranger",
+          "text": "(stops) Huh? Hey, Noir? Is that you?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(flinch) Hm? What? (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Stranger",
+          "text": "So it *IS* you. (comes closer)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh hi Rebecca! (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Heyyy, how's it going? Your favorite Rebecca Arc Here! (chuckles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(sighs) Goddamnit Rebecca, you don't have to remind me of that one time again and again. (puts phone back)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh, I will! I won't forget the time that you forgot my name in front of a crowd. You also must remember the worst part of that right? (menacing)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(exhales) It wasn't *that* bad."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yes it was! I told those people that you were my best friend. Who forgets the name of their best friend!? . . . Regular banter aside. How you doin?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(sits) I'm doin fine. How about you?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(pulls back chair) Oh you know, the usual stuff. (sits) Nothing out of the blue."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "There's alot of stuff that's *usual* about you so I can't decide which *usual* thing to choose."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Hey! What do you mean by that!? (pouts)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Why are you acting like a 12 year old? You're a hag, goddamnit. (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oi! 36 ain't that old . . . I *think*."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . you *think*, huh?"
+        },
+        {
+          "type": "sfx",
+          "text": "***clack***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Thanks for waiting! Here's your order."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Thank you. Oi hag, you want something?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . This guy. (exhales) I'll have the . . . steak, please."
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "(laughs) Right away."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Can you not do this infront of other people? Even the waiter was laughing. (exasperated)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "What? You're embarrassed of being a hag? No worries! Everyone gets older with time. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Okay okay, I‘m sorry."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Apology accepted! (chuckles) By the way, have you met Leila recently?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No? . . . Why?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Not much, I met her a few days before and just thought I ask."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh, yeah. No, I haven't met her recently."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Weren't you two doing a project together? That janky “fix a first-gen drone and repurpose it into a vaccum cleaner” project?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(scoffs) What kind of name is that? And, no. We weren't doing any project together. That was me just messing around."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh, I see. . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***chatter . . . murmur . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Should I ask her about the drones?* (pauses) . . . Hey?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Do you know about those fall-"
+        },
+        {
+          "type": "sfx",
+          "text": "***clunk***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "Thanks for waiting! Here's your steak."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Thank you! Looks amazing!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "(smiles) Anything else I can get for you?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "No, thank you."
+        },
+        {
+          "type": "dialogue",
+          "character": "Waiter",
+          "text": "(nods and leaves)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What were you saying again?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "The falling drones. Do you know about that?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . You don't know about that!? (shocked) I didn't mention them because I though you knew! . . . Haven't you checked the news yet!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No. (blinks) . . . I was going to, that's when you came. I'll check it right now. (takes out phone)"
+        },
+        {
+          "type": "story",
+          "text": "### *Headlines: The Glitch*"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "“The Glitch”? What? (wary)"
+        },
+        {
+          "type": "story",
+          "text": "*Breaking News: Today, at 4:00 AM Centralized Plane Time a glitch has occurred in Nirvana causing multiple issues around The Plane Realm. The cause is unknown. This event has caused the malfunctioning of drones and low-level AI. The Gatekeepers have not yet disclosed any information regarding the causes of this event. . . .*"
+        },
+        {
+          "type": "story",
+          "text": "*Furthermore, we are receiving reports that memories stored in Nirvana have been tampered with and are corrupted for multiple individuals. The victims' Vana Chips are also not functioning correctly according to the reports. Currently, the number of affected individuals is 10 per sector and the number is rising rapidly. We estimate the total damage to be approximately 1 billion Ordos.*"
+        },
+        {
+          "type": "story",
+          "text": "*Additionally . . . (fades out)* . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(pause) . . . What?"
+        }
+      ],
+      "links": [
+        "c1_zenith-district-mechabite_diner_exit"
+      ]
+    },
+    "c1_zenith-district-mechabite_diner_exit": {
+      "id": "c1_zenith-district-mechabite_diner_exit",
+      "nodetype": "mainbranch",
+      "description": "Chapter 1 begins. Noir and Rebecca react to 'The Glitch' news; chaos ensues with a steak mishap and a diner explosion, forcing them outside to assess the damage.",
+      "story": [
+        {
+          "type": "story",
+          "text": "# Neural Noir: The Case Of Missing Memories"
+        },
+        {
+          "type": "story",
+          "text": "## Chapter 1: The Anomaly"
+        },
+        {
+          "type": "sfx",
+          "text": "***chatter . . . chatter***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . What? I-is this real? (lifts head) Wait, Rebecca? Is this for real?"
+        },
+        {
+          "type": "sfx",
+          "text": "***muffled sound of a presenter on news***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(jaw drops) You, seriously didn't know? (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Well . . . yeah. (shrugs) That's why i'm asking."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(lowers fork) . . . Where have you been? Under a lathe in Gilded somewhere? (slams hand on desk lightly) HOW DO YOU NOT KNOW THIS!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(shrinks) W-well, I thought it was the normal testing going on. Y'know, the one they do for new tech. (clears throat)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . You know what, (scoffs) can't even be mad at you for thinking that. These bastards pull random stuff like that all the time. (stabs a piece of steak with her fork)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "RIGHT!? (sighs) I knew I wasn't going mad."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(lifts fork to her mouth) No no, you were gonna go mad after this little “test” had people literally glitching out. You woul-"
+        },
+        {
+          "type": "sfx",
+          "text": "***splat***"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "SHIT! (jumps back in her chair) MY DRESS! (drops fork on the table) Why!? Out of all the places!? Did!? (grabs a tissue) This bastard fall on my dress!? Ugh! (picks up the piece)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(laughs) Maybe it liked your dress?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Haha . . . (glares at Noir) Very funny . . . (dabs dress with tissue) Just when the day couldn't get any worse . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Don't worry. (chuckles) Your dress now matches with the steak. Happy? Mrs Ha-"
+        },
+        {
+          "type": "sfx",
+          "text": "***BOOOM! CRASH! SCREEEEEEEECH!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***building shakes . . . . faint screams***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(stands up) What was that!? (looks around) Why is the building shaking!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(startled) Does It look like I know something!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Fair enough. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Why are you standing there for then!? Let's go! (pushes back chair)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(wide eyed) Oooh! How did you know that we should leave right now? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Don't make me punch you in the face right now . . . (dead serious)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Someones mad. (rolls eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sighs) Get moving."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Roger. (starts walking to the door)"
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "story",
+          "text": "23:55 - 3525, 15th | 1525 PVF. \nMain Bazaar. Forge Nexus, Obelisk."
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(coughs) Damn! Why is all this dust here? Did something cra- (looks up) . . . Oh . . . Well, thats . . . a cargo drone? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(looks up) Dunno. Looks like a . . . cargo drone? To me but, this explains it. (points to the wreck) it nicked the . . . (squints) . . . the control hub . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Wha- (snaps head to her) What did you say!? (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(wide eyed) The cargo drone nicked the control hub as it was coming down . . . (shakey voice) Noir. (looks at Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Yeah. (looks at Rebecca) This might be worse than what we initally thought."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "T-the barrier . . . I-it's gone! (fidgety)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Calm down Rebecca. (looks at the crowd) Calm down."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I-i know! B-but . . . those barriers don't go down that easily! (looks around nervously)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(sighs) . . . Yeah. Things are looking pretty bad."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "W-what now? (takes deep breaths)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's see. We can . . ."
+        }
+      ],
+      "links": [
+        "c1_zenith-district_choice_to-lumious",
+        "c1_zenith-district_choice_to-checkdrone",
+        "c1_zenith-district_choice_to-talknpc"
+      ]
+    },
+    "c1_zenith-district_choice_to-lumious": {
+      "id": "c1_zenith-district_choice_to-lumious",
+      "nodetype": "norm",
+      "choice": "Leave For Lumious",
+      "description": "VanaNet Context: Prioritize safety. Retreat to Lumious, Noir's shop in Gilded Chasm, to regroup and assess.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Leave for Lumious?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(straightens up) A rare good idea from you . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Rare huh? (scoffs) Look whos talking, the one who's more rare to find NOT CRYING."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I-I WAS NOT! Okay, I was scared BUT I WASN'T CRYING!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah yeah. Whatever you say. (rolls eyes) Let's go."
+        },
+        {
+          "type": "sfx",
+          "text": "***creeeak . . . bang! CRASH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "AAH!- (jumps)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(startled) That scared me."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "That drone just fell . . . (panting)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Not our problem. Let's get moving."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_choice_to-checkdrone": {
+      "id": "c1_zenith-district_choice_to-checkdrone",
+      "nodetype": "norm",
+      "choice": "Check Out The Fallen Surveillance Drone",
+      "description": "VanaNet Context: Investigate the nearby fallen cargo drone. Its condition or logs might provide immediate clues about 'The Glitch'.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Check out that drone, I guess. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Why? (scrunches face) How would that help?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Dunno. We'll see. (looks at building) . . . How are we gonna get up there though?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Stairs? Elevator mayb-"
+        },
+        {
+          "type": "sfx",
+          "text": "***creeeaaak***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What was that? (looks at drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Maybe we don't have to go to it. (grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What? (confused)"
+        },
+        {
+          "type": "sfx",
+          "text": "***creeaaaak . . . bang! . . . . CRASH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(coughing) Whew! Told ya. (coughs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Con- (coughs) . . . Convenient. (dusts clothes) Ugh! First the damn steak and now this dust. How am I gonna clean all this!? (grinds teeth)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . You know, there's a pretty convenient thing for this. (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What is it? (straightens up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "A washing machine. Heard they're still around. (nods)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (picks up rock)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OI! (backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (exhales, drops rock) I swear to god if we didn't have a major issue going on right now, this (points to rock) would've been lodged in your head. (glares)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Can't even joke these days. (rolls eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (lowers down)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Okay! OKAY! NO JOKES! (backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Good. (dusts off clothes) Let's go."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Where? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (looks on ground)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "The drone! OHHHH! I REMEMBER NOW! (turns around, runs to the drone)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDrone": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_check-fallen-drone"
+      ]
+    },
+    "c1_zenith-district_choice_to-talknpc": {
+      "id": "c1_zenith-district_choice_to-talknpc",
+      "nodetype": "norm",
+      "choice": "Talk To Security",
+      "description": "VanaNet Context: Approach any remaining security personnel. They might have official information or be experiencing 'The Glitch' firsthand.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Ask security? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (narrows eyes) And what would that do? (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . We get some info? Is that a good answer?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sighs) And what are the chances that they have the \"info\" we want?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . We won't know that unless we ask. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay. Let's go the-"
+        },
+        {
+          "type": "sfx",
+          "text": "***creeeak . . . bang! CRASH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "AAH!- (jumps)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(startled) That scared me."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "That drone just fell . . . (panting)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Not our problem. Let's get moving."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "True. (looks around) I don't see any security personel around? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . True. (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What now? (looks at Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Talk to some random guy? I'm sure we can get *some* info-"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Hey! Look! (points)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Huh? Wher-? (squints) That's a security guard . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Bingo! Let's go. (starts running)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah! (runs)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "links": [
+        "c1_zenith-district_talk-to-npc"
+      ]
+    },
+    "c1_zenith-district_leave-for-lumious": {
+      "id": "c1_zenith-district_leave-for-lumious",
+      "nodetype": "branch",
+      "description": "Noir and Rebecca arrive at Lumious. The area is surprisingly untouched by falling drones.",
+      "story": [
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "story",
+          "text": "24:15 - 3525, 15th | 1525 PVF. \nMain Bazaar. Forge Nexus, Obelisk."
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Well, I didn't expect this, to be honest. (surprised)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Some luck you have. (looks around) All these fallen drones and not one hit your shop. Lucky."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Well, what can I say? (smug) Unlike someone, I'm blessed by the gods."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (pinches nose) Get inside."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Why so angry? (mocking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . COME HERE YOU- (jumps)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "AA- (cut)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***creeeeaak . . . WHAP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "AGH-OW!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(panting) . . . Told you to stop messing around."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "WHY IS YOUR HAND SO HEAVY!? Owww . . . (rubs head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You don't wanna know. (smirks) Anyways, why is this place messier than the last time I came here? (looks around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(straightens up) It isn't. You're hallucinating. You should lay off the coffee for a while. (smug)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah yeah. (sits down on chair) Now what?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(leans against the desk) Hmmm . . . should we first find out where all this originated from? (raises eyebrows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "That would be the logical option but . . . (folds arms) everything that's happened up until now isn't logical. (leans back)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Can't argue with that. (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Why don't we go to The Core? (sits up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Elysium? Why? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You just said that “We should figure where this came from.” and, if somethings effecting all realms then it must come from there. Right? (leans forward)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I was talking about searching the web. (takes out datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "But, going in person would be more helpful. You know that. (looks at Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *That's not a bad idea. But can we reach there safely?* . . . (scrunches face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Why aren't you saying anything? (skeptical)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Huh? (snaps back) Oh, uhh. Yeah, lets do that then."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay? I guess? . . . (settles back) Should we get going?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Sure, just lemme pi-"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG! . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(snaps head to sound) . . . What was that?"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG! BANG! SCREEEEEECH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(shoots off the chair) DUCK BEHIND THE DESK!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(ducks down) WHAT THE HELL IS THAT!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(peeks from the left of the desk) . . . A security robot!? What!?"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrrr . . .***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "OH SHI- (jumps back) Did it see me!? (whispering)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I don't think so. It would've shot already if it did. (tense) What gen was it? Did you see!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "A . . . hmmm. (squints) A fourth or fifth-gen. I don't know."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Security drones above third-gen kill in one shot . . . This is bad. (peeks from the right of the desk) We should . . ."
+        }
+      ],
+      "links": [
+        "c1_gilded-chasm-lumious_choice_leave-immediately",
+        "c1_gilded-chasm-lumious_choice_barricade-shop"
+      ]
+    },
+    "c1_gilded-chasm-lumious_choice_leave-immediately": {
+      "id": "c1_gilded-chasm-lumious_choice_leave-immediately",
+      "nodetype": "norm",
+      "choice": "Leave Immediately",
+      "description": "VanaNet Context: Tactical retreat. Current threat exceeds shop's defensive capabilities. Evacuate to a more secure location.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Leave. Like, right now."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Anything you wanna grab? (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Let me see . . . (looks around)"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG! SCREEEEECH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HURRY! (runs to the backdoor)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Uhmm- (looks around) This! (grabs Tool Store)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Come on! (waves)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I'm behind you! (runs)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "knowsSomeBackstory": false,
+          "pickedToolStore": true,
+          "pickedNeuraLink": false,
+          "pickedStrangeFigurine": false,
+          "pickedVanaChipSpare": false
+        }
+      },
+      "links": []
+    },
+    "c1_gilded-chasm-lumious_choice_barricade-shop": {
+      "id": "c1_gilded-chasm-lumious_choice_barricade-shop",
+      "nodetype": "norm",
+      "choice": "Barricade The Shop",
+      "description": "VanaNet Context: Fortify current position. Utilize available resources to create a defensible perimeter. Allows time to secure essential gear.",
+      "timeConsuming": true,
+      "timeWeight": 2,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Barricade the shop. Block that damn bastard out of here."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You sure we can hold him off? Also, why would you wanna stay here!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Didn't we come here to grab stuff!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . True. (widens eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Here, help me with this desk. (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Wha-? You're gonna block the shutter with this!? (looks at desk)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(taps desk) Veltracine baby."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh. Then . . . Yeah. That makes sense. (stands up) What did they say about Veltracine? Stronger than titanium and a little heavier than steel?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Stronger than tungsten and lighter than titanium, idiot. (sighs) Why does that even matter right now?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oi. I need to know the material of the thing i'll be hiding behind in a sec. Don't wanna die early."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Early? (chuckles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glares at Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "The desk. (points at the desk) The desk."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sighs) Pick it up."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(lifts up one side of the desk)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(lifts up other side) T-throw it!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(nods) Throw it."
+        },
+        {
+          "type": "sfx",
+          "text": "***BAM! whirrrr, whirrrr***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG! BANG!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "This will do the trick!"
+        },
+        {
+          "type": "sfx",
+          "text": "***whoosh . . . DHUNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "W-where in the world did you get that Hexalloy from!? (shocked) Isn't that the material for drone armour!? Why is it in your tool store!? (points at Rebecca's hand)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Hehe, girls secret. (snickers)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Wha-! . . . (sighs) Ok fine! Keep your secret then. Do we have any idea why these ones are getting messed up too!? You know how tough they are to break into."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Shouldn't you know this? (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "What do you mean I should know!? I didn't make these! (points to the drone outside)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "NOT THAT IDIOT! DIDN'T YOU WORK AS A SECURITY SYSTEMS DEVELOPER!? DON'T YOU KNOW THEIR SYSTEMS WORK? (whispering)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Ohhhh! Yeah. Yeah, I kinda do. Good point."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . What? (raises eyebrow)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "God! Why am I stuck here with this idiot who doesn't even remember what he used to do? (pinches nose)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "THAT WAS A WHILE AGO! OKAY!? AND! I don't recall stuff from the past that often."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (shocked) What do you mean you don't?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "What? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Did-huh? (widens eyes) WHAT. DO. YOU. MEAN. BY. \"I don't recall stuff\"!? YOU HAVE TO RECALL STUFF!? YOU DON'T USE NIRVANA!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Ohhh! No, I mean yeah. I do. Why? (concerned)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Then how did you forget!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Uhhh . . . *I don't think she knows. Should I tell her*? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Say something . . . (wary)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Hmmm . . . *Let's tell her, I guess*. My Vana Chip's corrupted. (straight face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What? (dumbfounded) Say that again? I think I didn't hear correctly. (leans in)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "My Vana Chip is corrupted."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (shocked) Wha-Then-Huuuh? What? (backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You okay? (concerned)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "No i'm not! What do you mean your Vana Chip is messed up? How are you still functioning!? Ho- . . . The malfunction . . . (realizes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . What about that? I remember the news saying that corrupted Vana Chips were frying people left and right. Turning them into zombies . . . sort of. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . H-how are you so calm right now!? THOSE ZOMBIES RIPPED OUT VANA CHIPS FROM PEOPLES BRAINS! YOU COULDN'T EVEN RELOCATE THOSE PEOPLE! AND YOU'RE ONE OF THEM RIGHT NOW! (backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No i'm not. Otherwise you would've already been dead."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Th-thats . . .  (stops) H-how are you still here then!? Didn't the gatekeepers take you!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh uhhh, I don't know about that. They just didn't."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (mouth falls open) W-what do you mean they didn't!? (scared) They caught every zombie back then! How didn't you get caught!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh no. Mine didn't malfunction then . . . I just messed it up on my own. I think . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Rebecca? (steps closer)"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "D-don't come close! (pushes arms forwards)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(stops)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You-! Why didn't you tell me earlier!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I didn't think it was important! I don't even know why the gatekeepers haven't shown up on my door!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . You won't rip out my Vana Chip right? (wary)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No. I'm not a zombie . . . (looks away) *At least I don't think I am.* (mumbles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Fine . . . I'll take your word for it then. (straightens up) But! Don't expect me to trust you completely . . . for now. (glares)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "That's fine. (nods) I don't anyone to, especially after that lore drop."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah . . . That was something else. What's it like? Living with that thing. (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "HAH!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "AAA! (falls back) DON'T! STAY AWAY!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(laughs) HAHAHAH! Got you!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glares) Is this the time? I'm asking you a serious question and you pull this shit. Are you kidding me!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh come on! I had to! The timing was perfect! Here. (extends hand)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(swats it away) I can get up on my own. (stands up) Now what? Wanna tell me something else or should we leave? (rolls eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***BANG!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . I think we should leave. (points at shutter)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(looks at shutter) . . . Yeah. Just tell me, I need to get this Hexalloy back in. (waves Tool Store)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Okay, just lemme grab . . . (looks around)"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "knowsSomeBackstory": true
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_itemchoice_toolstore",
+        "c1_gilded-chasm-lumious_itemchoice_neuralink",
+        "c1_gilded-chasm-lumious_itemchoice_figurine",
+        "c1_gilded-chasm-lumious_itemchoice_vanachip",
+        "c1_gilded-chasm-lumious_itemchoice_leave-noitems"
+      ]
+    },
+    "c1_gilded-chasm-lumious_itemchoice_toolstore": {
+      "id": "c1_gilded-chasm-lumious_itemchoice_toolstore",
+      "nodetype": "norm",
+      "choice": "Grab Tool Store",
+      "description": "VanaNet Context: Secure personal Tool Store. Essential for repairs, modifications, and interfacing with various technologies.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . The Tool Store."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I have one? (shows Tool Store)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "They're linked to the owner's chip remember? (walks to closet)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh! Yeah . . . (nods) Okay. Just be quick."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(opens closet) *Here it is*. (grabs Tool Store) Got it."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "pickedToolStore": true
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_post-itemgrab_decision"
+      ]
+    },
+    "c1_gilded-chasm-lumious_itemchoice_neuralink": {
+      "id": "c1_gilded-chasm-lumious_itemchoice_neuralink",
+      "nodetype": "norm",
+      "choice": "Grab Neura Link",
+      "description": "VanaNet Context: Acquire Neura Link device. Allows for direct data interface and potential system manipulation. High utility for tech-related challenges.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . This. (turns around, grabs Neura Link)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What's that? (raises eyebrows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Neura Link."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Wh-? Ohhhh. (realizes) I forgot you were a security systems dev back then."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Who's memory is bad again? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "pickedNeuraLink": true
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_post-itemgrab_decision"
+      ]
+    },
+    "c1_gilded-chasm-lumious_itemchoice_figurine": {
+      "id": "c1_gilded-chasm-lumious_itemchoice_figurine",
+      "nodetype": "norm",
+      "choice": "Grab Strange Figurine",
+      "description": "VanaNet Context: Secure unidentified figurine. Origin and purpose unknown. May hold sentimental or undiscovered practical value.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . What's this? (points to something)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "A toy? (looks at figurine) I didn't know you were into these things. (scoffs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I don't know what this is either! (grabs figurine) Looks like some old robot? (shows Rebecca)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(squints) . . . Yeah. Kind of."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We're taking it! (grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Seriously? (groans) Ugh, you know what. Just hurry up."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "pickedStrangeFigurine": true
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_post-itemgrab_decision"
+      ]
+    },
+    "c1_gilded-chasm-lumious_itemchoice_vanachip": {
+      "id": "c1_gilded-chasm-lumious_itemchoice_vanachip",
+      "nodetype": "norm",
+      "choice": "Grab Vana Chip?",
+      "description": "VanaNet Context: Consider taking spare Vana Chip. High-risk, high-reward. Potentially illegal, but could be vital for repairs or bypassing corrupted systems.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Where did I put that again? (mumbles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What? Did you say something?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Oh no. Just looking for a thing. (looks around, moves stuff)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What's that “thing”? (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "A Vana Chip. (looks at lathe)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "A WHAT!? (shocked) Why do you have one of those!? You- . . . Oh. I forgot you worked with these. (pinches nose)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . You use Nirvana right?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Shut it. (glares)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Okay okay, Mrs Hag. Or Mrs Dramatic should I say? (scoffs) . . . *Where did I put it? I think its-Ah!* Found it! (goes to lathe) Hehe, a spare never really hurt anybody. (picks up Vana Chip)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . This idiot. (mumbles) I swear you're gonna get us both locked behind bars. Or worse, put in stasis. (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Naaah. That won't happen . . . Atleast I think so. (grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Just get on with it. (puts hand on forehead)"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "pickedVanaChipSpare": true
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_post-itemgrab_decision"
+      ]
+    },
+    "c1_gilded-chasm-lumious_itemchoice_leave-noitems": {
+      "id": "c1_gilded-chasm-lumious_itemchoice_leave-noitems",
+      "nodetype": "norm",
+      "choice": "Leave",
+      "description": "VanaNet Context: Decision point. All necessary items secured or no further items deemed essential. Proceed with exiting Lumious.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Hmm. You know what? Let's go. (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Huh? Why did we come here then!? (irritated)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "To grab something. But . . . Nothing makes sense to grab right now. (turns back) I mean, do you have a bright idea? (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Just go. (picks up Hexalloy)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Behind you."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "pickedToolStore": false,
+          "pickedNeuraLink": false,
+          "pickedStrangeFigurine": false,
+          "pickedVanaChipSpare": false
+        }
+      },
+      "links": [
+        "c1_gilded-chasm-lumious_final-exit_sequence"
+      ]
+    },
+    "c1_gilded-chasm-lumious_post-itemgrab_decision": {
+      "id": "c1_gilded-chasm-lumious_post-itemgrab_decision",
+      "nodetype": "branch",
+      "description": "Noir has grabbed an item. Rebecca waits. Decide to grab more or leave.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . I'm done."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Wow! Only took you like, seven years. Good Job! (death smile) Slowpoke."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Someone can't wait. (shrugs)"
+        }
+      ],
+      "flavour": [  
+            {
+                "pickedToolStore": [
+                    {
+                        "type": "dialogue",
+                        "character": "Rebecca",
+                        "text": "Oh I can wait. But, if that Tool Store has junk in it . . . I'll report you myself. (narrows eyes)"
+                    },
+                    {
+                        "type": "dialogue",
+                        "character": "Player",
+                        "text": "Snitch. (rolls eyes)"
+                    }
+                ]
+            },
+            {
+                "pickedNeuraLink": [
+                    {
+                        "type": "dialogue",
+                        "character": "Rebecca",
+                        "text": "Oh please. Are you gonna alter the time in my brain using that strange thing. (scoffs)"
+                    },
+                    {
+                        "type": "dialogue",
+                        "character": "Player",
+                        "text": ". . . Not a bad idea, to be honest. (nods)"
+                    }
+                ]
+            },
+            {
+                "pickedStrangeFigurine": [
+                    {
+                        "type": "dialogue",
+                        "character": "Rebecca",
+                        "text": ". . . Tell someone you spent seven years searching for a toy to take with you when the world was literally falling apart. I'll wait. (folds arms)"
+                    },
+                    {
+                        "type": "dialogue",
+                        "character": "Player",
+                        "text": "It wasn't seven years Mrs Impatient. (rolls eyes)"
+                    }
+                ]
+            },
+            {
+                "pickedVanaChip": [
+                    {
+                        "type": "dialogue",
+                        "character": "Rebecca",
+                        "text": "You and your illegal junk. ***(scoffs)*** Just so you know, I ABSOLUTELY won't help you shove this into someone. ***(folds arms)***"
+                    },
+                    {
+                        "type": "dialogue",
+                        "character": "Player",
+                        "text": ". . . Why would you think i'd need your help doing that? ***(confused)***"
+                    },
+                    {
+                        "type": "dialogue",
+                        "character": "Rebecca",
+                        "text": "Oi-"
+                    }
+                ]
+            }
+      ],
+      "post_flavour_story": [
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "***(picks up Hexalloy)*** Okay, decided to finally move?"
+        }
+      ],
+      "flags": {},
+      "links": [
+        "c1_gilded-chasm-lumious_final-exit_sequence"
+      ]
+    },
+    "c1_gilded-chasm-lumious_final-exit_sequence": {
+      "id": "c1_gilded-chasm-lumious_final-exit_sequence",
+      "nodetype": "mainbranch",
+      "description": "Security drone breaks in. Noir and Rebecca make a hasty exit from Lumious.",
+      "story": [
+        {
+          "type": "sfx",
+          "text": "***BANG! SCREEEEECH! BANG!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "IT'S BROKEN IN! RUN! (grabs Rebecca's arm)"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRRR!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "GO! GO! (runs to the backdoor)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I'M WITH YOU! HURRY!"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "links": []
+    },
+    "c1_zenith-district_check-fallen-drone": {
+      "id": "c1_zenith-district_check-fallen-drone",
+      "nodetype": "branch",
+      "description": "Noir and Rebecca approach the fallen surveillance drone for investigation. Leads to choices on how to inspect it.",
+      "story": [
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "story",
+          "text": "24:00 - 3525, 15th | 1525 PVF. \nMain Bazaar. Forge Nexus, Obelisk."
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at drone) It isn't that bad. At least from here. (squints)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah, everything looks perfect when you look at it from a mile away. (scoffs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You need to get your brain calibrated. Calibrating your Vana Chip ain't enough. (narrows eyes) We're only about 50 meters or so away. (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Where did my rock go? (looks around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (starts running to drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "YOU COME BACK HERE! (runs after Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We don't have time! (runs faster)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "WAI-! (slows down, panting) H-how are you so damn fast? (puts hands on knees)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "It's okay! (looks behind) It's just your age showing! (chuckles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh you're SO DEAD! (starts running again)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Heheheh . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***whoooshh!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Woah! That was close! (looks behind)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(multiple rocks in hand) Hehe. (throws another one)"
+        },
+        {
+          "type": "sfx",
+          "text": "***whooOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Shi-! (ducks down)"
+        },
+        {
+          "type": "sfx",
+          "text": "***CLINKKK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (stops)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (stops, drops rocks) Its probably fine. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(tilts head, scrunches face) . . . (sighs, looks at drone) It's a heavy surveillance drone. Fifth-gen. Even your eyesight is messed up. (scoffs)"
+        },
+        {
+          "type": "sfx",
+          "text": "***THUNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OW! (rubs arm) WHAT WAS THAT FOR!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Dunno . . . (rubs knuckles, shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (shakes head) Unbelievable. (sighs) Anyways, let's . . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDrone": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_check-drone_one",
+        "c1_zenith-district_check-drone_two",
+        "c1_zenith-district_check-drone_four",
+        "c1_zenith-district_check-drone_three"
+      ]
+    },
+    "c1_zenith-district_check-drone_one": {
+      "id": "c1_zenith-district_check-drone_one",
+      "nodetype": "norm",
+      "choice": "Check The Condition",
+      "description": "VanaNet Context: Perform external visual inspection. Assess for combat damage or environmental impact. Quick, low-risk initial scan.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Just check the exterior. (leans in)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Again. Why? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I mean, “Crashed after having and fight.” and “Crashed after frying itself” are two very different things."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . And? (folds arms) What would that info do for us?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Just shut up and watch. (straightens up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Okay? (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(walks around drone) . . . *No visible signs of combat. Or even a fight with something else. The Lenses are fine. The Plating is spotless. The Thrusters also look fine. They're worn out just a tiny bit but not enough to cause problems. Then . . . Did it just . . . Internally fry itself? . . . How?* . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrrrr . . . whirr. whirrrr.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (looks around) . . . (freezes) Noir."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *How can it do that? These things have insane protection algos and routines . . . Unless* . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "NOIR! (shouts)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(snaps back) Huh-wha-? Oh. (turns around) What?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(points in the distance)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "What? (turns head, squints) Those are . . . security dro-SECURTY DRONES!? (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Exactly. (lowers hand)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Why are they in a market for gods sake!? (widens eyes) Shouldn't they be on the Frontlines!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh! Good question! Lemme just ask my brain. Maybe it knows. (looks up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs, pinches nose)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Mmm, nope. My brain said that it doesn't know also. He said to ask someone who probably was a SS Dev back in the day. (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (puts hand on forehead) Run."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Where to? (scrunches face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Your mo- . . . (exhales) Lumious. Like, where else can you go right now?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Want me to ask my brain again?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Just go. (sighs)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCond": true,
+          "hasCheckedDroneLogs": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_check-drone_two": {
+      "id": "c1_zenith-district_check-drone_two",
+      "nodetype": "norm",
+      "choice": "Check The Logs",
+      "description": "VanaNet Context: Access the drone's operational logs via Datapad. May reveal error codes, last directives, or signs of tampering.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Check the logs. (takes out Datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Won't that take a lot of time? (folds arms)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "It shouldn't . . . In theory. (narrows eyes) But, if my thoughts about this are correct . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Then what? (gulps)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Then . . . Then (widens eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What!? Spit it out already! (nervous)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Then . . . I don't know. (shrugs) It might take a little bit more time but . . . That's about it. (crouches down)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (freezes, pinches nose) . . . (sighs) What was I even expecting?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Why are you asking me? (turns head around)"
+        },
+        {
+          "type": "sfx",
+          "text": "***THWACK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(drops datapad) OW! (grabs back) WHY IN THE SPINE!? WANT TO MAKE ME A WHEELCHAIR USER FOR LIFE!? (rubs back)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(pulls back foot) You deserved it. (folds arms) What should I do?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Not kicking me in the back, is what you should do. Owwww . . . (picks up datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (raises foot)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You shou- (turns around) AY! AYYYY! (shoots up, jumps back) CHILL! (steadies himself)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I am chill. (glares) Now stop playing."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Check the physical condition of this guy. (taps drone's Armour Plates)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Sure. Anything else?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Nah. Just try not to miss anything. (looks at drone) Any small crack or abrasion could tell us something."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay. (walks closer to the drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Now while she's doing that, lemme copy the logs real quick*. (walks to the front of the drone)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Noir. (raises head) This looks totally fine? No blemishes, cracks or anything else in the plates. The neumatics look worn out but, not enough to cause a problem. Thrusters too . . . (confused) What is going on? . . . You got anything on your side? (walks to the front)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . No . . . *Why? There should be something if they're straight up glitching . . . Wait* . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . . \n[ESSD-485365] Thusters overloading, safety now of- . . . (Extra Safety System Dump)\n[SDCF-549323] Oath revised. forcefully. Will now Ki- . . . (System Dump Core Functions)\n[SDNO-324243] Traces erased . . . (System Dump Nirvana Override)\n. . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *What? Why is-* . . . (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(leans down) What are the logs? Lemme see."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(lifts up Datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "These aren't that ba- . . . (jaw drops) What? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (turns head, looks at Rebecca) You actually just don't know what this means right. (straight face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(straightens up) Hehe . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (pinches nose) These show that, someone or something forcefully overrided the Oath AND the basic functions . . . (looks at datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (eyes wide, shocked) What? The Oath got overrided? . . . Doesn-Huh-? Bu-? (stutters)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah . . . (narrows eyes) Only Nirvana can change that . . . These things will now kill on sight. No discrimination. (looks at drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at Rebecca) Valid reaction. And- (clicks “details” on datapad)"
+        },
+        {
+          "type": "story",
+          "text": ". . . \n[ESSD-485365] {07:34 - 3525, 12th | 1525 PVF.} (15654231) . . .\n[SDCF-549323] {12:59 - 3525, 13th | 1525 PVF.} (21316453) . . .\n[SDNO-324243] {07:35 - 3525, 12th | 1525 PVF.} (54891231) . . .\n. . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Someone is messing with the logs . . . *The order number is messed up* . . . (exhales) . . . This is bad, bad."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "We're all gonna die? (shakey)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No we're not. Atleast if we watch out for these . . . But, you can't guess which one's the bad one without reading it's logs sooo. (smiles) We're gonna die."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (goes pale) Y-you're j-j-joking r-right? . . . RIGHT!? (fidgety)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(looks at Datapad) No . . . Unfortunately. But, take deep breaths. We'll manage somehow. (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HOW!? (panicking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Calm. Down. (grabs Rebecca's shoulders) Can you hear me? Calm. Down. You're gonna be fine. No one is specifically targeting you."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (nods) . . . (backs off) H-hmph! You f-fell for m-my act! I-i wasn't scared! (straightens up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks behind her) Oh. A Security Drone. Seventh-gen. (grins) The designers popped off with that design."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "W- (snaps aroud) WHAT!? W-WHERE!? (looks around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(turns around) YOU MOTHERF-!"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrrr.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(snaps head to look at sound)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "W-WHAT WAS THAT!? (looks around) THAT SOUND ONLY COMES FROM-"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRR! WHIRRRR!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Robots . . . (freezes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Security Drones. Fifth-gen it seems . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEN WHY ARE WE STANDING HERE!? SHOULDN'T WE RUN!? (panics)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah . . . Just . . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCond": true,
+          "hasCheckedDroneLogs": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_copy-drone-logs_one",
+        "c1_zenith-district_copy-drone-logs_two"
+      ]
+    },
+    "c1_zenith-district_copy-drone-logs_one": {
+      "id": "c1_zenith-district_copy-drone-logs_one",
+      "nodetype": "norm",
+      "choice": "Copy Logs",
+      "description": "VanaNet Context: Data acquisition critical. Copy anomalous drone logs to Datapad for later, safer analysis.",
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Lemme copy the logs. (looks at Datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEN HURRY UP!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(crouches down, clicks “copy” on Datapad)"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrr. whiiirrrrrRRR!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HURRY! (screams)"
+        },
+        {
+          "type": "sfx",
+          "text": "***plink!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "All done! (grabs Rebecca's arm) Let's go. (starts running)"
+        },
+        {
+          "type": "sfx",
+          "text": "***bang! . . . WHOOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "AAa- (screams, ducks down)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Woah! (ducks down) That was close! Don't look back Rebecca!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "O-OKAY-!"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCopiedDroneLogs": true,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_drone-investigation_escape-to-lumious"
+      ]
+    },
+    "c1_zenith-district_copy-drone-logs_two": {
+      "id": "c1_zenith-district_copy-drone-logs_two",
+      "nodetype": "norm",
+      "choice": "Don't Copy Logs",
+      "description": "VanaNet Context: Prioritize immediate escape. Data acquisition secondary to survival against active threats.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . You know what, Let's go. (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "T-THEN-! WHY DID YOU-? UGH! (groans) NEVERMIND! LET'S GO! (starts running)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah. (runs after her)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCopiedDroneLogs": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_drone-investigation_escape-to-lumious"
+      ]
+    },
+    "c1_zenith-district_drone-investigation_escape-to-lumious": {
+      "id": "c1_zenith-district_drone-investigation_escape-to-lumious",
+      "nodetype": "mainbranch",
+      "description": "After the drone log decision, Noir and Rebecca escape the security drones and decide to head to Lumious.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(stops around corner, panting) It's gone now . . . Haah. Haven't run that much in a long time. (streches back)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(panting) . . . Haaah, haah. Th-that was brutal . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at Rebecca, confused) T-that's what I just said? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glares at Noir) So only you have a tongue?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Razor blades disguised as tongues don't count. (scoffs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Lemme just rip that out then. (walks towards Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "S-see!? (backs off) You're just fine! Haha . . . Ha. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(stops) . . . (chuckles) Thanks."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(straightens up) No problem. Let's go."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Lumious? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(nods) Lumious."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_check-drone_three": {
+      "id": "c1_zenith-district_check-drone_three",
+      "nodetype": "norm",
+      "choice": "Check Condition and Logs (takes longer)",
+      "description": "VanaNet Context: Comprehensive initial scan. Check both physical condition and access operational logs for a fuller picture. Higher time cost.",
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's do a full check. Condition and logs. (takes out Datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Alright, if you think it's worth the time. I'll start on the exterior. (walks closer to the drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Okay, full diagnostic then.* (walks to the front of the drone)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Noir. (raises head) This looks totally fine? No blemishes, cracks or anything else in the plates. The neumatics look worn out but, not enough to cause a problem. Thrusters too . . . (confused) What is going on? . . . You got anything on your side? (walks to the front)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . No . . . *Why? There should be something if they're straight up glitching . . . Wait* . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . . \n[ESSD-485365] Thusters overloading, safety now of- . . . (Extra Safety System Dump)\n[SDCF-549323] Oath revised. forcefully. Will now Ki- . . . (System Dump Core Functions)\n[SDNO-324243] Traces erased . . . (System Dump Nirvana Override)\n. . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Security Drones. Fifth-gen it seems . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEN WHY ARE WE STANDING HERE!? SHOULDN'T WE RUN!? (panics)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah . . . Just . . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCond": true,
+          "hasCheckedDroneLogs": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_copy-drone-logs_one",
+        "c1_zenith-district_copy-drone-logs_two"
+      ]
+    },
+    "c1_zenith-district_check-drone_four": {
+      "id": "c1_zenith-district_check-drone_four",
+      "nodetype": "norm",
+      "choice": "Check The Core",
+      "description": "VanaNet Context: Deep-level diagnostics. Access the drone's core systems. Requires bypassing initial checks. Highest potential for critical data, highest risk.",
+      "timeConsuming": true,
+      "timeWeight": 2,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Check it's (points to drone) Core."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Is that really necessary? (folds arms) Won't just logs do the trick?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . You aren't wrong but . . . You know that The Core and the body around it are separate things right? What if the logs don't really tell the whole story?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . True. (looks at drone) Also, doesn't the drone itself ask for the physical condition and logs before it lets you access the core? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yup. (sighs) It's gonna take time but . . . It should be worth it. (nods)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "“Should” . . . Eh? (steps forward, taps drone's armour plates) You check the logs. I don't know how those work anyways."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Roger. (walks to the front of the drone)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Noir. (raises head) This looks totally fine? No blemishes, cracks or anything else in the plates. The neumatics look worn out but, not enough to cause a problem. Thrusters too . . . (confused) What is going on? . . . You got anything on your side? (walks to the front)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . No . . . *Why? There should be something if they're straight up glitching . . . Wait* . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . . \n[ESSD-485365] Thusters overloading, safety now of- . . . (Extra Safety System Dump)\n[SDCF-549323] Oath revised. forcefully. Will now Ki- . . . (System Dump Core Functions)\n[SDNO-324243] Traces erased . . . (System Dump Nirvana Override)\n. . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *What? Why is-* . . . (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(leans down) What are the logs? Lemme see."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(lifts up Datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "These aren't that ba- . . . (jaw drops) What? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (turns head, looks at Rebecca) You actually just don't know what this means right. (straight face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(straightens up) Hehe . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (pinches nose) These show that, someone or something forcefully overrided the Oath AND the basic functions . . . (looks at datapad)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (eyes wide, shocked) What? The Oath got overrided? . . . Doesn-Huh-? Bu-? (stutters)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah . . . (narrows eyes) Only Nirvana can change that . . . These things will now kill on sight. No discrimination. (looks at drone)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (shocked)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at Rebecca) Valid reaction. And- (clicks “details” on datapad)"
+        },
+        {
+          "type": "story",
+          "text": ". . . \n[ESSD-485365] {07:34 - 3525, 12th | 1525 PVF.} (15654231) . . .\n[SDCF-549323] {12:59 - 3525, 13th | 1525 PVF.} (21316453) . . .\n[SDNO-324243] {07:35 - 3525, 12th | 1525 PVF.} (54891231) . . .\n. . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Someone is messing with the logs . . . *The order number is messed up* . . . (exhales) . . . This is bad, bad."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "We're all gonna die? (shakey)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No we're not. Atleast if we watch out for these . . . But, you can't guess which one's the bad one without reading it's logs sooo. (smiles) We're gonna die."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (goes pale) Y-you're j-j-joking r-right? . . . RIGHT!? (fidgety)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(looks at Datapad) No . . . Unfortunately. But, take deep breaths. We'll manage somehow. (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HOW!? (panicking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Calm. Down. (grabs Rebecca's shoulders) Can you hear me? Calm. Down. You're gonna be fine. Let's just quickly check The Core and leave."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (takes deep breaths) O-okay."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(pats Rebecca's shoulder) Good job. (crouches down) . . . *I think it should be here . . . Ah! Found it!*"
+        },
+        {
+          "type": "sfx",
+          "text": "***click! bzz! bzzz!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "W-what's that sound? (nervous)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Nothing, just The Core Terminal opening up. (slightly backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "The Core Terminal? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah. The thing where you actually enter the logs and confirm the condition of the drone."
+        },
+        {
+          "type": "sfx",
+          "text": "***hisssssss.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(opens flap) Since, The Core will go crazy if the body is damaged. Which it isn't but . . . I'm more worried about the logs. (narrows eyes) But . . . Let's give it a shot."
+        },
+        {
+          "type": "sfx",
+          "text": "***beep. beep . . . beeeeep.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***beep . . . beep. beeeeep.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***plink!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "It worked? . . . *Strange* . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Really!? (looks at Terminal) What now?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You should back off for this part. (grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What? (scrunches face) Wh-"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "OH SHI-! (jumps back)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Told you. (chuckles)"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRR! KLUNK!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***CREEAAAAK! THUMP!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***Hissssss.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(points to glowing spherical object) That's The Core. (grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Woaaaah! (shocked) That's The Core? I thought it would be much bigger."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(walks closer to The Core) This one has a bigger one then those small drones. Be honoured. Not many people get to see these. (looks at Rebecca, grins)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Was I supposed to clap there? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Very funny. (turns around) Now, all that's left is . . . What's that? (squints)"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrr. whirrrrr.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What's what? (turns around) . . . What (squints) are those?"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrrrr.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(freezes) Security Drones. (widens eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(snaps head around) WHAT!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You heard me. (looks at Core) We don't have much time. Those are probably fourth or fifth-gen ones. They shouldn't be here in the first place. They are stationed on the frontlines. (narrows eyes) I guess The Glitch is effecting everything."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HOW ARE YOU SO CALM!? (panics) SHOULDN'T WE BE RUNNING RIGHT NOW!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We're this close to getting The Core logs . . . Or maybe . . . Even the whole Core. (realizes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You're not thinking of- . . . No . . . We don't have the time! (points to horde of Security Drones) They'll get us!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We can use the drone's Armour Plating as cover! Should buy us enough time!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "UGH! FINE! Just hurry! (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah! I just need to . . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCond": true,
+          "hasCheckedDroneLogs": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_drone-core-inspect_one",
+        "c1_zenith-district_drone-core-inspect_two"
+      ]
+    },
+    "c1_zenith-district_drone-core-inspect_one": {
+      "id": "c1_zenith-district_drone-core-inspect_one",
+      "nodetype": "norm",
+      "choice": "Check Core's Physical Condition",
+      "description": "VanaNet Context: Visually inspect the exposed Core for physical damage or anomalies. Quick assessment under pressure.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Check the condition! I already have the other logs! (climbs Armour Plates)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Weren't you gonna take the whole Core!? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Change of plans."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Well! Be quick then! They're almost he-"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRRR! WHIRRRR!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BUZZZZZ! BUZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEY SAW US! (snaps head around) WHAT NOW!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Uhhhh-! (looks at Terminal)"
+        },
+        {
+          "type": "sfx",
+          "text": "***beep. beep.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***clink . . . clack. clink.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Hold this plate infront of us!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay! (picks up plate)"
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "This fine!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Perfect! Hold it like this for five minutes!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "FIVE MINUTES!? (shrieks) WHAT ARE YOU GONN-"
+        },
+        {
+          "type": "sfx",
+          "text": "***bang! bang! bang!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEY'RE AIMING HERE! HURRY!"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OH! (ducks down) Phew! That one was close! (looks at the core) . . . *It's . . . cracked . . . Is this what I seeing in those logs? . . . But . . . Then again* . . . (narrows eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP! DHUMP!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOOSH! WHOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "YOU DONE!? (shouts) IT'S GETTING PRETTY HARD TO HOLD THIS HERE WITH ALL THESE ROUNDS GETTING FIRED!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(jumps down) Gimme the plate and get behind me!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Here! (slightly moves aside)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(holds Armour Plate) Thanks! Now get behind me and walk in the direction of the fire!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "O-okay! (nods)"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "SHI-! (ducks) THAT WAS CLOSE!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No it wasn't. It went over the plate."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (confused) But that sounded so close!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Chill out Mrs Dramatic. (chuckles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***WHAP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OW! (stops) I'M HOLDING THE PLATE! WHY ARE YOU TRYING TO GET US KILLED!?"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You had it coming. Don't blame me. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Just stay behind me."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNKK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We're clear. (exhales)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "That was scary! (crouches)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "If things shooting at you isn't scary, I don't know what is. (looks at Rebecca)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Want another smack? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OH AND! WHEN SOMEONE IS TRYING TO PROTECT YOU, YOU DON'T PUNCH HIM!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh! Uhhh . . . Sorry. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Apology accepted. (sighs) Let's go."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah. We've wasted alot of time here already. (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "True."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCoreCond": true,
+          "hasCheckedDroneCoreLogs": false
+        }
+      },
+      "links": [
+        "c1_zenith-district_drone-investigation_escape-to-lumious"
+      ]
+    },
+    "c1_zenith-district_drone-core-inspect_two": {
+      "id": "c1_zenith-district_drone-core-inspect_two",
+      "nodetype": "norm",
+      "choice": "Check Core's Logs",
+      "description": "VanaNet Context: Attempt to extract logs directly from the drone's Core. Riskier and more time-consuming, but potentially more revealing.",
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Check the Logs! (climbs Armour Plates)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Wait!? Don't you need to take out The Core to check the logs!? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah! (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Well! Be quick then! They're almost he-"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRRR! WHIRRRR!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BUZZZZZ! BUZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEY SAW US! (snaps head around) WHAT NOW!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Uhhhh-! (looks at Terminal)"
+        },
+        {
+          "type": "sfx",
+          "text": "***beep. beep.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***clink . . . clack. clink.***"
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Hold this plate infront of us!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay! (picks up plate)"
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNNK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "This fine!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Perfect! Hold it like this for . . . twenty minutes!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . TWENTY MINUTES!? (shrieks) I'M GONNA DIE BY THEN! WHAT ARE YOU GONN-"
+        },
+        {
+          "type": "sfx",
+          "text": "***bang! bang! bang!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "THEY'RE AIMING HERE!"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OH! (ducks down) Phew! That one was close! (looks at Rebecca) YOU'RE DOING GREAT!"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP! DHUMP!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOOSH! WHOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "WHAT DO YOU MEAN \"YOU'RE DOING GREAT\"!? (shouts) IT'S GETTING PRETTY HARD TO HOLD THIS HERE WITH ALL THESE ROUNDS GETTING FIRED!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "PLEASE JUST HOLD OUT TILL I GET THE LOGS! (looks at Terminal) . . . *Let's get these damn logs* . . . (connects Datapad to Terminal) . . . *5 minutes!?* . . . (looks at Core) . . . *Is this a sixth-gen Core!?* . . . (looks at drone) . . . *What's a sixth-gen Core doing in a fifth-gen body!?* . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "HOW MUCH TIME!? (shrieks)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "5 MINUTES! (starts log copying)"
+        },
+        {
+          "type": "sfx",
+          "text": "***whirrrrrrr. clink, clank.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "ARE THERE SECURITY DRONES BEHIND US!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "NO! THIS IS JUST THE CORE HOLD MAKING NOISES!"
+        },
+        {
+          "type": "sfx",
+          "text": "***hisssss.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *HURRY* . . . (looks at remaining time)"
+        },
+        {
+          "type": "story",
+          "text": "03:24"
+        },
+        {
+          "type": "story",
+          "text": "02:45"
+        },
+        {
+          "type": "story",
+          "text": "02:15"
+        },
+        {
+          "type": "story",
+          "text": "01:00"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "ONE MINUTE!"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "story",
+          "text": "00:55"
+        },
+        {
+          "type": "story",
+          "text": "00:40"
+        },
+        {
+          "type": "story",
+          "text": "00:20"
+        },
+        {
+          "type": "story",
+          "text": "00:10"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I CAN'T HOLD OUT MUCH LONGER NOIR!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "*HURRY PLEASE!* . . . (nervous)"
+        },
+        {
+          "type": "story",
+          "text": "00:08"
+        },
+        {
+          "type": "story",
+          "text": "00:05"
+        },
+        {
+          "type": "story",
+          "text": "00:03"
+        },
+        {
+          "type": "story",
+          "text": "00:02"
+        },
+        {
+          "type": "story",
+          "text": "00:01"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(places hand over Datapad)"
+        },
+        {
+          "type": "story",
+          "text": "00:01"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Huh?* . . . (freezes)"
+        },
+        {
+          "type": "story",
+          "text": "00:01 . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***plink!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(snatches up Datapad) DONE!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "GREAT! NOW LET'S GET OUT OF HERE!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Should I? . . . Is it worth it? Should I take The Core?* . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "NOIR!?"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedDroneCoreCond": true,
+          "hasCheckedDroneCoreLogs": true,
+          "hasCopiedDroneLogs": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_take-drone-core_one",
+        "c1_zenith-district_take-drone-core_two"
+      ]
+    },
+    "c1_zenith-district_take-drone-core_one": {
+      "id": "c1_zenith-district_take-drone-core_one",
+      "nodetype": "norm",
+      "choice": "Take Core",
+      "description": "VanaNet Context: High-stakes gamble. Attempt to physically extract the drone's Core. Extremely dangerous, but yields the most direct evidence.",
+      "timeConsuming": true,
+      "timeWeight": 3,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . REBECCA!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "WHAT!?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "JUST WAIT ONE MORE SECOND! GOTTA RIP THIS CORE OUT!"
+        },
+        {
+          "type": "sfx",
+          "text": "***bang! bang! BANG!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "ARE YOU OUT OF YOUR DAMN MIND!? WE'RE GONNA DIE HERE BECAUSE OF THAT!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(looks at Rebecca) Do you trust me Rebecca?"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP! DHUMP!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOSH! WHOOOSH!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHIRRRRR! WHIRRRR!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(exhales) . . . Yeah."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Then just hold out bit longer. This isn't gonna take much time. (looks at Core)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (scrunches face)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . *Time to get this out* . . . (brings hand over Core) . . . *I don't have the things right now . . . And I know if this fails and I fry myself . . . Rebecca's gonna die too* . . . (closes eyes, scrunches face) . . . AGH! TO HELL WITH IT! (grabs Core)"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZ! BZZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "AAAAAAA-GHKHG! (pulls on Core)"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZZZZZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "G-GET OUT YOU BASTAAAARD-"
+        },
+        {
+          "type": "sfx",
+          "text": "***clang.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "AAAAAA- (falls off drone)"
+        },
+        {
+          "type": "sfx",
+          "text": "***THUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "YOU ALRIGHT!? (turns around) YOU FE-! What happened to your arm!? . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sits up) . . . (looks at left arm) It's burnt. Can't see from this close? (scoffs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "LISTEN HERE YOU-! I'M TRYING TO A-"
+        },
+        {
+          "type": "sfx",
+          "text": "***Bzzzz. Bzzz.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(holds up Core) Got it. Heh. (grins)"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (looks back, narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . This isn't your fault Rebecca. (stands up) Let's go. Gimme the plate. (extends hand)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Shut it. Stay behind me. (starts slowly moving backwards)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (chuckles) Thank you."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We're clear. (collapses against a wall) Phew!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (looks at Noir's arm) . . . Why did you do such a stupid thing?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(laughs) It wasn't stupid. This-"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "IT WAS STUPID! YOU IDIOT!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks down) This (holds up Core) is gonna help us figuring out what's causing all this . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "I KNOW THAT! BUT THERE HAD TO BE A BETTER WAY OF DOING THAT!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "COULDN'T WE HAVE JUST COME AFTER THE SECURITY DRONES HAD GONE!? WITH THE EQUIPMENT!? YOU KNOW BARE CORES FRY PEOPLE ON CONTACT-!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . I know . . . I'm sorry. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (pinches nose) Don't ever worry me like that again! Idiot! (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "I won't. I'm sorry. (looks at Rebecca) Sit down. Catch your breath a bit."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sits down) What now? We can't go to Lumious. Or, I won't let you go there. Not when there are killer drones in the way."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "The Core. (leans head against wall)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "You know what i'm trying to say. (looks at Rebecca)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . We shouldn't travel through a Conduit when your in this condition but . . . (clicks tongue) I don't see what else we can do."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Hehe. (chuckles) I knew you would agree."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Shut it. (looks away)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasDroneCore": true
+        }
+      },
+      "links": []
+    },
+    "c1_zenith-district_take-drone-core_two": {
+      "id": "c1_zenith-district_take-drone-core_two",
+      "nodetype": "norm",
+      "choice": "Leave Core",
+      "description": "VanaNet Context: Too risky. Abort Core extraction. Prioritize escape with currently acquired data.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(jumps down) Gimme the plate and get behind me!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Here! (slightly moves aside)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(holds Armour Plate) Thanks! Now get behind me and walk in the direction of the fire! (starts backing off slowly)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "O-okay! (nods)"
+        },
+        {
+          "type": "sfx",
+          "text": "***WHOOOSH!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "SHI-! (ducks) THAT WAS CLOSE!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "No it wasn't. It went over the plate."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (confused) But that sounded so close!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Chill out Mrs Dramatic. (chuckles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***WHAP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OW! (stops) I'M HOLDING THE PLATE! WHY ARE YOU TRYING TO GET US KILLED!?"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUMP! DHUMP!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "You had it coming. Don't blame me. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Just stay behind me."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***KTHUNKK!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "We're clear. (exhales)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "That was scary! (crouches)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "If things shooting at you isn't scary, I don't know what is. (looks at Rebecca)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Want another smack? (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "OH AND! WHEN SOMEONE IS TRYING TO PROTECT YOU, YOU DON'T PUNCH HIM!"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh! Uhhh . . . Sorry. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Apology accepted. (sighs) Let's go."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Yeah. We've wasted alot of time here already. (stands up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "True."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasDroneCore": false
+        }
+      },
+      "links": [
+        "c1_zenith-district_drone-investigation_escape-to-lumious"
+      ]
+    },
+    "c1_zenith-district_talk-to-npc": {
+      "id": "c1_zenith-district_talk-to-npc",
+      "nodetype": "branch",
+      "description": "Noir and Rebecca find and approach a glitching security guard.",
+      "story": [
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "story",
+          "text": "24:02 - 3525, 15th | 1525 PVF. \nMain Bazaar. Forge Nexus, Obelisk."
+        },
+        {
+          "type": "story",
+          "text": "---"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . This . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": "(stuttering) A-a-access . . . den-denied . . . grrraant . . . error . . . ac-ac-ac . . . cesssss . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***static.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . He doesn't look fine . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "A victim huh? (folds arms) Should we try to talk to him?"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasTalkedWithNpc": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_talk-to-npc_one"
+      ]
+    },
+    "c1_zenith-district_talk-to-npc_one": {
+      "id": "c1_zenith-district_talk-to-npc_one",
+      "nodetype": "norm",
+      "choice": "Call Out The Security Guy",
+      "description": "VanaNet Context: Attempt verbal communication with the affected security guard. Assess responsiveness and cognitive state.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Yeah. (nods) Hey! (shakes Security Guard)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": ". . . No-n-not-err-do not-belong . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . He isn't responding. (narrows eyes) Do you think he's already dead? (frowns)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Maybe . . . (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . What now? (looks at Noir)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(looks at Security Guard) . . ."
+        }
+      ],
+      "links": [
+        "c1_zenith-district_convo-try-npc_one",
+        "c1_zenith-district_convo-try-npc_two",
+        "c1_zenith-district_npc-interaction_leave"
+      ]
+    },
+    "c1_zenith-district_convo-try-npc_one": {
+      "id": "c1_zenith-district_convo-try-npc_one",
+      "nodetype": "norm",
+      "choice": "Try Again",
+      "description": "VanaNet Context: Persist with verbal/physical prompts. Attempt to break through the guard's corrupted state. Limited attempts advised.",
+      "maxRepeat": 3,
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "story1": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "Hey! (grabs Security Guard's shoulder) Can you hear me!?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": ". . . V-v-ver . . . ify-name-n-name? Wh-who . . . d-do you belong to?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": ". . ."
+            }
+          ]
+        },
+        {
+          "story2": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "Hey!? (shakes Security Guard)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": ". . ."
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": "Let me try."
+            },
+            {
+              "type": "sfx",
+              "text": "***WHAP!***"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": "(stumbles)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": "CAN. YOU. HEAR. US!?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": "They c-came for me—twice. First in uniforms, then in l-light . . . No difference. No difference."
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "Heh. (scoffs)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": ". . . (glares at Noir)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "(looks away) . . ."
+            }
+          ]
+        },
+        {
+          "story3": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "One final try. Rebecca. Grab him."
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": "On it. (grabs Security Guard's wrists)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "(shakes Security Guard's head) OI! CAN YOU HEAR ME!?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": "Initiating sequence . . . s-sequence . . . sequence . . . no sequence found."
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": ". . . (lets go) This isn't working. (sighs)"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "bool": {}
+      },
+      "links": [
+        "c1_zenith-district_talk-to-npc_one"
+      ]
+    },
+    "c1_zenith-district_convo-try-npc_two": {
+      "id": "c1_zenith-district_convo-try-npc_two",
+      "nodetype": "norm",
+      "choice": "Ask To Inspect Vana Chip",
+      "description": "VanaNet Context: Request permission to inspect the guard's Vana Chip. Unlikely to receive consent in current state, but a procedural step.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's inspect his Vana Chip."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Isn't that . . . insensitive? (fidgets)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "It is. But . . . What other choice do we have? (looks at Security Guard) We'll ask anyways."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "He isn't responding. Why waste time? (confused)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Dunno. Just feels right. (shrugs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . True. (nods)"
+        }
+      ],
+      "links": [
+        "c1_zenith-district_npc-vana-chip-examine_one",
+        "c1_zenith-district_npc-vana-chip-examine_two",
+        "c1_zenith-district_npc-inspection_leave"
+      ]
+    },
+    "c1_zenith-district_npc-vana-chip-examine_one": {
+      "id": "c1_zenith-district_npc-vana-chip-examine_one",
+      "nodetype": "norm",
+      "choice": "Try Again (to ask for Vana Chip inspection)",
+      "description": "VanaNet Context: Reiterate request to inspect Vana Chip. Monitor for any flicker of comprehension or consent.",
+      "maxRepeat": 3,
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "story1": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "(grabs Security Guard's shoulders) Hey! CAN WE INSPECT YOUR VANA CHIP!?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": "Initiating sequence . . . s-sequence . . . sequence . . . no sequence found."
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": ". . ."
+            }
+          ]
+        },
+        {
+          "story2": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "OI! (shakes Security Guard) WE'RE GONNA CHECK IT! DO YOU AGREE!?"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": ". . ."
+            },
+            {
+              "type": "dialogue",
+              "character": "Rebecca",
+              "text": "No response . . . Again. (exhales)"
+            }
+          ]
+        },
+        {
+          "story3": [
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": "Hey. We're opening the Vana Chip Flap. (reaches hand to the back of Security Guard's head)"
+            },
+            {
+              "type": "dialogue",
+              "character": "Security",
+              "text": "They c-came for me—twice. First in uniforms, then in l-light . . . No difference. No difference."
+            },
+            {
+              "type": "dialogue",
+              "character": "Player",
+              "text": ". . . (sighs)"
+            }
+          ]
+        }
+      ],
+      "links": [
+        "c1_zenith-district_convo-try-npc_two"
+      ]
+    },
+    "c1_zenith-district_npc-vana-chip-examine_two": {
+      "id": "c1_zenith-district_npc-vana-chip-examine_two",
+      "nodetype": "norm",
+      "choice": "Forcefully Inspect It",
+      "description": "VanaNet Context: Consent unobtainable. Proceed with non-consensual Vana Chip access. Necessary for data, but ethically questionable.",
+      "timeConsuming": true,
+      "timeWeight": 1,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (sighs) Get him pinned down. (backs off)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (puts foot infront of Security Guard)"
+        },
+        {
+          "type": "sfx",
+          "text": "***thud!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Done! (smiles)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "He still is like us . . . (exasperated)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Oh . . . My bad. (frowns)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (exhales) Let's get this over with. We've already wasted alot of time. (crouches)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "What do you want me to do?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Just keep an eye out for stuff. (opens Vana Chip Flap)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Okay . . . Whats the review? (curious)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at Vana Chip)"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasInspectedVanaChip": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_npc-vc-inspect_one",
+        "c1_zenith-district_npc-vc-inspect_two"
+      ]
+    },
+    "c1_zenith-district_npc-vc-inspect_one": {
+      "id": "c1_zenith-district_npc-vc-inspect_one",
+      "nodetype": "norm",
+      "choice": "Check Physical Condition",
+      "description": "VanaNet Context: Visually examine the exposed Vana Chip for external damage, burn marks, or signs of tampering.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . No visible damage. It's perfect. (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Then, these things are fried internally. Right? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah. Most probably. (exhales)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(straightens up) What now?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(closes Flap) Lumious. (stands up) Let's go."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glances at Security Guard) You sure it's alright to leave him like this?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (freezes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Pull out his Vana Chip? (furrows brows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns around) That may be the only way . . . (crouches, opens Flap) I'm sorry."
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUNK!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": "AAAAA-a-c-esss-s-sto-stop! (holds head) . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***bzz. thud.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(stands up, turns around) I'm sorry . . . (starts walking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(walks behind Noir) . . . (turns head, glances at Security Guard) . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedNpcVcCond": true,
+          "hasCheckedNpcVcLogs": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_npc-vc-inspect_two": {
+      "id": "c1_zenith-district_npc-vc-inspect_two",
+      "nodetype": "norm",
+      "choice": "Check Logs",
+      "description": "VanaNet Context: Connect Datapad to the guard's Vana Chip. Attempt to extract diagnostic logs for signs of specific errors or malicious code.",
+      "timeConsuming": true,
+      "timeWeight": 2,
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . No visible damage. It's perfect. (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Then, these things are fried internally. Right? (tilts head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "Yeah. Most probably. (exhales, takes out Datapad) Lemme check the logs. (connects Datapad to Vana Chip)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "story",
+          "text": "{MEM} (12654) [XCD874] . . . Memory out of sync . . . trying aga- . . .\n{COG} (23156) [DCZ945] . . . Overload! Overload! Overlo- . . .\n{NVC} (12316) [JFD231] . . . Finished sync . . . Erasing jun- . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (narrows eyes) . . . *All these are in different parts of the brain? There isn't any issue with the body? . . . XCD874 is a lymph node in the lower back of the brain . . . I think i'm sure on this . . . But? Why are they doing node based updates? don't they update the Frontal Cortex only?* . . . (sighs)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Fried internally?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(disconnects Datapad) Yeah. The memory update cycle is messed up. It's overloading the brain with read and write operations. (pinches nose) This is cruel . . ."
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (sighs) What now?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (looks at Vana Chip)"
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasCheckedNpcVcCond": true,
+          "hasCheckedNpcVcLogs": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_npc-vc-action_take-chip",
+        "c1_zenith-district_npc-vc-action_leave-chip"
+      ]
+    },
+    "c1_zenith-district_npc-vc-action_take-chip": {
+      "id": "c1_zenith-district_npc-vc-action_take-chip",
+      "nodetype": "norm",
+      "choice": "Take Vana Chip",
+      "description": "VanaNet Context: Extract the corrupted Vana Chip for detailed analysis. A grim necessity for evidence, but ends the guard's current state.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's take this with us. (points at Vana Chip)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . That would be . . . Yeah. Do it. (looks away)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(reaches hand to Vana Chip)"
+        },
+        {
+          "type": "sfx",
+          "text": "***plunk! bzz. bzzz.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": ". . . (body stops moving)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (stands up) I'm sorry . . . (puts Vana Chip in pocket) . . . I'm sorry. (turns around, starts walking) Let's go to The Core. (narrows eyes)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "Don't we need to drop by your shop? (catches up)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . We don't have time. (scrunches face)"
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasTakenNpcVanaChip": true
+        }
+      },
+      "links": [
+        "c2_the-spire-control-hub_arrive"
+      ]
+    },
+    "c1_zenith-district_npc-vc-action_leave-chip": {
+      "id": "c1_zenith-district_npc-vc-action_leave-chip",
+      "nodetype": "norm",
+      "choice": "Leave (Vana Chip with Guard)",
+      "description": "VanaNet Context: Data extracted. Leaving the physical chip. A difficult decision regarding the guard's state.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's leave. (stands up, turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glances at Security Guard) You sure it's alright to leave him like this?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (stops)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Pull out his Vana Chip? (furrows brows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns back) That may be the only way . . . I'm sorry. (crouches, reaches hand to Vana Chip)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(looks away, closes eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUNK!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": "AAAAA-a-c-esss-s-sto-stop! (holds head) . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***thud.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": ". . . (body stops moving)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(closes Flap, turns around) I'm sorry . . . (starts walking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(walks behind Noir) . . . (turns head, glances at Security Guard) . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasTakenNpcVanaChip": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_npc-inspection_leave": {
+      "id": "c1_zenith-district_npc-inspection_leave",
+      "nodetype": "norm",
+      "choice": "Leave",
+      "description": "VanaNet Context: Abort Vana Chip inspection. Situation too sensitive or further attempts deemed futile/unethical.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's leave. (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glances at Security Guard) You sure it's alright to leave him like this?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (stops)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Pull out his Vana Chip? (furrows brows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns around) That may be the only way . . . I'm sorry. (reaches hand to the back of Security Guard's head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(looks away, closes eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUNK!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": "AAAAA-a-c-esss-s-sto-stop! (holds head) . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***thud.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": ". . . (body stops moving)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns around) I'm sorry . . . (starts walking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(walks behind Noir) . . . (turns head, glances at Security Guard) . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasInspectedVanaChip": false,
+          "hasTakenNpcVanaChip": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    },
+    "c1_zenith-district_npc-interaction_leave": {
+      "id": "c1_zenith-district_npc-interaction_leave",
+      "nodetype": "norm",
+      "choice": "Leave",
+      "description": "VanaNet Context: Disengage from unresponsive guard. Further interaction seems unproductive without more direct methods.",
+      "story": [
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . Let's leave. (turns around)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . (glances at Security Guard) You sure it's alright to leave him like this?"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": ". . . (stops)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": ". . . Pull out his Vana Chip? (furrows brows)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns around) That may be the only way . . . (walks to Security Guard) I'm sorry. (reaches hand to the back of Security Guard's head)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(looks away, closes eyes)"
+        },
+        {
+          "type": "sfx",
+          "text": "***DHUNK!***"
+        },
+        {
+          "type": "sfx",
+          "text": "***BZZZZZZZZZZZZZ!***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": "AAAAA-a-c-esss-s-sto-stop! (holds head) . . ."
+        },
+        {
+          "type": "sfx",
+          "text": "***thud.***"
+        },
+        {
+          "type": "dialogue",
+          "character": "Security",
+          "text": ". . . (body stops moving)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Player",
+          "text": "(turns around) I'm sorry . . . (starts walking)"
+        },
+        {
+          "type": "dialogue",
+          "character": "Rebecca",
+          "text": "(walks behind Noir) . . . (turns head, glances at Security Guard) . . ."
+        },
+        {
+          "type": "story",
+          "text": ". . ."
+        }
+      ],
+      "flags": {
+        "bool": {
+          "hasInspectedVanaChip": false,
+          "hasTakenNpcVanaChip": false,
+          "wentToLumious": true
+        }
+      },
+      "links": [
+        "c1_zenith-district_leave-for-lumious"
+      ]
+    }
+  }
