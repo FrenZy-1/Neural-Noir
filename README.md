@@ -4,3 +4,27 @@ A curses based text adventure game.
 
 > [!WARNING]
 > Initially made on windows with visual studio 2022. No plans to port to linux.
+
+---
+
+![FullscreenNotice](./src/assets/1.jpg)
+
+![Logo](./src/assets/3.jpeg)
+
+![Gameplay](./src/assets/7.jpeg)
+
+---
+
+### Exe structure
+
+```bash
+NeuralNoir/
+    data/
+        game.json
+    NeuralNoir.exe
+
+```
+
+---
+
+> Ik its bad 😭
