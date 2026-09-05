@@ -7,11 +7,11 @@ A curses based text adventure game.
 
 ---
 
-![FullscreenNotice](./public/images/1.jpeg)
+![FullscreenNotice](./public/images/1.webp)
 
-![Logo](./public/images/3.jpeg)
+![Logo](./public/images/3.webp)
 
-![Gameplay](./public/images/7.jpeg)
+![Gameplay](./public/images/7.webp)
 
 ---
 
